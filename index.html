@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Week 10 Lab</title>
+</head>
+<body>
+
+    <div id="app">
+
+        <h1>Week 10 Lab</h1>
+
+        <!-- First Name -->
+        <input type="text" v-model="firstName" placeholder="First Name">
+
+        <!-- Last Name -->
+        <input type="text" v-model="lastName" placeholder="Last Name">
+
+        <p>Full Name: {{ fullName }}</p>
+
+        <!-- Quantity -->
+        <input type="number" v-model="quantity" min="0">
+
+        <p>Price per item: ${{ pricePerItem }}</p>
+
+        <p>Total Price: ${{ totalPrice }}</p>
+
+        <!-- Clear Button -->
+        <button @click="clearFields">Clear Fields</button>
+
+    </div>
+
+    <!-- Vue CDN -->
+    <script src="https://unpkg.com/vue@3.4.31/dist/vue.global.js"></script>
+
+    <!-- Your JS -->
+    <script src="scripts/app.js"></script>
+
+</body>
+</html>
